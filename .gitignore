@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.coverage
+*.coverage*
+.cache/
+.mypy_cache/
+.pytest_cache/
+.build/
+dist/
+build/
+*.egg-info/
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+.venv/
+venv/
+.env.*
+
+# Docs/outputs
+*.docx
+*.txt
